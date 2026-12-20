@@ -6,6 +6,14 @@ Turn it on once (Terminal):
 
     curl -sL https://github.com/Ayomide716/lucent-updates/releases/latest/download/go | sudo sh
 
+## 1.3.1
+- Dock: the centred Plank dock is back with its zoom and launch animations; no coloured box behind the open app
+- New Lucent sign-in screen to the approved design (the standard one takes over if it ever fails)
+- Crisp top bar icons, battery percentage, menus and calendar open as floating rounded cards
+- Firefox: red, yellow and green window dots in one bar
+- USB sticks: a notice and a soft sound when plugged in or pulled out
+- Welcome sound at sign-in; sound chip kept awake to stop speaker pops
+
 ## 1.3.0
 - New dock: floating dark glass with small dots under open apps
 - Red, yellow and green window buttons in every app, Firefox and Apps included
