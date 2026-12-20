@@ -4,7 +4,10 @@ Update channel for Lucent, the desktop on the N42 Chromebook. Updates show in Ap
 
 Turn it on once (Terminal):
 
-    curl -fsSL https://raw.githubusercontent.com/Ayomide716/lucent-updates/main/setup.sh | sudo sh
+    curl -sL https://github.com/Ayomide716/lucent-updates/releases/latest/download/go | sudo sh
+
+## 1.2.2
+- Updates now come from GitHub Releases, so Apps > Updates always sees the newest one
 
 ## 1.2.1
 - Clock on Lagos time, set from the internet

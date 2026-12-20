@@ -1,19 +1,14 @@
 #!/bin/sh
-# Turns on Lucent updates. Run once:  curl -fsSL https://raw.githubusercontent.com/Ayomide716/lucent-updates/main/setup.sh | sudo sh
+# Lucent: turn on (or repair) the update channel and install the newest Lucent update.
 set -e
 cat > /etc/apt/sources.list.d/lucent-updates.sources <<'SRC'
 # Lucent update channel (fixes show in Apps > Updates)
 Types: deb
-URIs: https://raw.githubusercontent.com/Ayomide716/lucent-updates/main/
+URIs: https://github.com/Ayomide716/lucent-updates/releases/latest/download/
 Suites: ./
 Trusted: yes
 SRC
-apt-get update
-# Lucent 1.1: VLC replaces VS Code on this laptop
-DEBIAN_FRONTEND=noninteractive apt-get purge -y code 2>/dev/null || true
-rm -f /etc/apt/sources.list.d/vscode.sources /etc/apt/sources.list.d/vscode.list
-DEBIAN_FRONTEND=noninteractive apt-get install -y lucent-desktop
-apt-get autoremove -y >/dev/null 2>&1 || true
+apt-get update -o Acquire::Retries=3 || true
+DEBIAN_FRONTEND=noninteractive apt-get install -y -o Acquire::Retries=3 lucent-desktop
 echo
-echo "Lucent updates are on, and Lucent 1.1 is installed. Restart the laptop to see every change."
-echo "From now on, new Lucent updates show in Apps > Updates."
+echo "Lucent $(cat /usr/share/lucent/update-version) is installed. New updates will show in Apps > Updates."

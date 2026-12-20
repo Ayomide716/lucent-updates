@@ -1,0 +1,17 @@
+Package: lucent-desktop
+Version: 1.2.2
+Architecture: all
+Maintainer: Lucent <Ayomide716@users.noreply.github.com>
+Depends: vlc, brightnessctl, keyd, plank, picom, dconf-cli, appstream, libnotify-bin, util-linux, systemd-timesyncd, packagekit-tools
+Recommends: i965-va-driver
+Filename: lucent-desktop_1.2.2_all.deb
+Size: 9780
+MD5sum: cb919cdb0fe2521598d0c715d81af63e
+SHA1: f5aced08e7c7d7e3beaa18f12a0eaa44e5d89a5a
+SHA256: 91d89b2501c9e93ba46aa5d76ebe65a7d28fe9cf2e23da7910608a4dfdf3cffd
+Section: x11
+Priority: optional
+Description: Lucent desktop updates
+ Fixes and improvements for the Lucent desktop, delivered through the
+ Lucent update channel and shown in Apps > Updates.
+
