@@ -6,6 +6,10 @@ Turn it on once (Terminal):
 
     curl -sL https://github.com/Ayomide716/lucent-updates/releases/latest/download/go | sudo sh
 
+## 1.3.2
+- Lucent's sign-in screen now really turns on (the installer's own setting had kept the old one)
+- Dock floats about 10px above the bottom edge, with a small white dot under open apps
+
 ## 1.3.1
 - Dock: the centred Plank dock is back with its zoom and launch animations; no coloured box behind the open app
 - New Lucent sign-in screen to the approved design (the standard one takes over if it ever fails)
