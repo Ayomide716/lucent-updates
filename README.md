@@ -10,6 +10,7 @@ Turn it on once (Terminal):
 - Clock on Lagos time, set from the internet
 - Lucent button at the top left opens search, like the Search key
 - Checks for updates 10 minutes after start-up and every 6 hours
+- Restart, Shut Down, Sleep and Log Out in search
 
 ## 1.2.0
 - Terminal shows Lucent 1.2

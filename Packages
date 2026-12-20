@@ -39,10 +39,10 @@ Maintainer: Lucent <Ayomide716@users.noreply.github.com>
 Depends: vlc, brightnessctl, keyd, plank, picom, dconf-cli, appstream, libnotify-bin, util-linux, systemd-timesyncd, packagekit-tools
 Recommends: i965-va-driver
 Filename: pool/lucent-desktop_1.2.1_all.deb
-Size: 9456
-MD5sum: db7ab47581fc618dffe3ac2546cc0ec3
-SHA1: 363d1f006d9abc81dedef95a03d9e3c5b0a50a66
-SHA256: bbddaa8a9ea534d051927570113cf366b607f4366c1814935840573960def194
+Size: 9780
+MD5sum: 783402f88ce6f9469f2b480f249d5f6e
+SHA1: 754f009beabe4e477b6496c81f150776a0dd3885
+SHA256: 98bff0abddc862120595c2b2572d33e47b71478e119e14cdee3f3e8ff8a9df01
 Section: x11
 Priority: optional
 Description: Lucent desktop updates
