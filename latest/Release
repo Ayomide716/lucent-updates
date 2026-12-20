@@ -2,9 +2,9 @@ Origin: Lucent
 Label: Lucent updates
 Suite: stable
 Codename: lucent
-Date: Sun, 20 Dec 2026 16:09:08 +0000
+Date: Sun, 20 Dec 2026 16:23:59 +0000
 Architectures: all amd64
 Description: Lucent update channel
 SHA256:
- def29c365fd851a26c0979042557cd882a04e56fed219575c8c2e308953ac63d 677 Packages
- adc772937ca0580bf6eeeda7879a29b189414d3af12f26c80fbc784b07a2ad4d 474 Packages.gz
+ 5d175909fbae2fcc2ba04f02f2e7433ff4eac1f3e0af346cfae83a290184580e 749 Packages
+ 082e2f83a402c9a1ebc139ef9928dc76220a9e63e21e26ca9135e9534251c72e 522 Packages.gz

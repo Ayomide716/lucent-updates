@@ -6,6 +6,15 @@ Turn it on once (Terminal):
 
     curl -sL https://github.com/Ayomide716/lucent-updates/releases/latest/download/go | sudo sh
 
+## 1.3.0
+- New dock: floating dark glass with small dots under open apps
+- Red, yellow and green window buttons in every app, Firefox and Apps included
+- Rounded dark-glass menus for Wi-Fi, Bluetooth, battery, notifications and right-click
+- Calendar card that closes when you click away
+- New sign-in screen: big clock, glass name and password fields
+- Waking from sleep no longer leaves a blank screen (no lock-screen switch)
+- USB sticks: a notice with Open and Eject when you plug one in
+
 ## 1.2.2
 - Updates now come from GitHub Releases, so Apps > Updates always sees the newest one
 
