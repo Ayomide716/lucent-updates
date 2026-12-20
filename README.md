@@ -6,6 +6,14 @@ Turn it on once (Terminal):
 
     curl -sL https://github.com/Ayomide716/lucent-updates/releases/latest/download/go | sudo sh
 
+## 1.4.0
+- Sign-in to desktop: a calm Welcome over the wallpaper until the desktop is ready, no black flash; Apps' background service no longer starts at sign-in
+- Updates install on their own: downloaded in the background, installed while the laptop shuts down or restarts; a small notice after Lucent updates
+- Settings > Dock: "Automatically hide the dock" so apps fill the screen
+- One matching set of app icons everywhere
+- Speed and battery: freeze guard (earlyoom), heat control (thermald), weekly drive trim, automatic cleanup, lighter Firefox, fewer background services, suspend at 5% battery
+- Wi-Fi reconnects after sleep; warning when the drive is almost full; quicker fades
+
 ## 1.3.2
 - Lucent's sign-in screen now really turns on (the installer's own setting had kept the old one)
 - Dock floats about 10px above the bottom edge, with a small white dot under open apps

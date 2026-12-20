@@ -1,15 +1,15 @@
 Package: libplank-common
 Source: plank
-Version: 0.11.89-6+lucent3
+Version: 0.11.89-6+lucent4
 Architecture: all
 Maintainer: Rico Tzschichholz <ricotz@ubuntu.com>
 Installed-Size: 443
 Depends: dconf-gsettings-backend | gsettings-backend
-Filename: libplank-common_0.11.89-6+lucent3_all.deb
-Size: 107024
-MD5sum: c16676fd48171e91d0eda9dba8501168
-SHA1: 5394814de0a848afe68b6ea96d9b3090ec91c094
-SHA256: a54ba6bcf6272fbbc088446ad3de53ab4b25eea0b3326a15710b630529210b1e
+Filename: libplank-common_0.11.89-6+lucent4_all.deb
+Size: 107036
+MD5sum: 4ace954155b1b1517adc5e1d3277b78f
+SHA1: 3f784952479ed5c2c62362bf565b20e285ea290e
+SHA256: 45f2980b67cd1df09090c6025100a273751208722bd75322db8704696d234f90
 Section: utils
 Priority: optional
 Multi-Arch: foreign
@@ -26,16 +26,16 @@ Description: Library to build an elegant, simple, clean dock (shared files)
 
 Package: libplank1
 Source: plank
-Version: 0.11.89-6+lucent3
+Version: 0.11.89-6+lucent4
 Architecture: amd64
 Maintainer: Rico Tzschichholz <ricotz@ubuntu.com>
 Installed-Size: 841
-Depends: libbamf3-2t64 (>= 0.4.0), libc6 (>= 2.38), libcairo-gobject2 (>= 1.13.0), libcairo2 (>= 1.14.0), libdbusmenu-glib4 (>= 0.4.2), libdbusmenu-gtk3-4 (>= 0.6.2), libgdk-pixbuf-2.0-0 (>= 2.26.0), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.44.0), libgtk-3-0t64 (>= 3.19.12), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 2.91.6), libx11-6 (>= 2:1.2.99.901), libxfixes3 (>= 1:5.0), libxi6 (>= 2:1.6.99.1), libplank-common (= 0.11.89-6+lucent3), bamfdaemon
-Filename: libplank1_0.11.89-6+lucent3_amd64.deb
-Size: 301816
-MD5sum: bed53f53e7a6fff6e4d451429cac43e9
-SHA1: 400258ca0a7b8d90b1a696cf71512731a5ba8588
-SHA256: 5d2f8f1b52376265bcee96f0ed4593121e0b0e9f4c9d9ae60d982e300f53f196
+Depends: libbamf3-2t64 (>= 0.4.0), libc6 (>= 2.38), libcairo-gobject2 (>= 1.13.0), libcairo2 (>= 1.14.0), libdbusmenu-glib4 (>= 0.4.2), libdbusmenu-gtk3-4 (>= 0.6.2), libgdk-pixbuf-2.0-0 (>= 2.26.0), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.44.0), libgtk-3-0t64 (>= 3.19.12), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 2.91.6), libx11-6 (>= 2:1.2.99.901), libxfixes3 (>= 1:5.0), libxi6 (>= 2:1.6.99.1), libplank-common (= 0.11.89-6+lucent4), bamfdaemon
+Filename: libplank1_0.11.89-6+lucent4_amd64.deb
+Size: 302424
+MD5sum: 2170cef2662d610c5aa443884915b0d9
+SHA1: 5a64190d7f1cb19a7b14464157c38d5bb4b0d097
+SHA256: ccfe0e6a409b0e5030c799fbb314f9198acc223121c784fa94a6f5e260b6dd60
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -51,16 +51,16 @@ Description: Library to build an elegant, simple, clean dock
  This package contains the shared library used by docks based on Plank.
 
 Package: lucent-desktop
-Version: 1.3.2
+Version: 1.4.0
 Architecture: all
 Maintainer: Lucent <Ayomide716@users.noreply.github.com>
-Depends: vlc, brightnessctl, keyd, picom, dconf-cli, appstream, libnotify-bin, util-linux, systemd-timesyncd, packagekit-tools, plank (>= 0.11.89-6+lucent3), libplank1 (>= 0.11.89-6+lucent3), gsimplecal, xfce4-panel, udisks2, gvfs, thunar-volman, gnome-software-plugin-deb, python3-gi, gir1.2-lightdm-1, gir1.2-gtk-3.0, lightdm-gtk-greeter
+Depends: vlc, brightnessctl, keyd, picom, dconf-cli, appstream, libnotify-bin, util-linux, systemd-timesyncd, packagekit-tools, plank (>= 0.11.89-6+lucent4), libplank1 (>= 0.11.89-6+lucent4), gsimplecal, xfce4-panel, udisks2, gvfs, thunar-volman, gnome-software-plugin-deb, python3-gi, gir1.2-lightdm-1, gir1.2-gtk-3.0, lightdm-gtk-greeter, unattended-upgrades, x11-utils, gir1.2-pango-1.0, earlyoom, thermald, python3-xlib
 Recommends: i965-va-driver
-Filename: lucent-desktop_1.3.2_all.deb
-Size: 38376
-MD5sum: cdbba44f72331b8f73ad66f668f3399c
-SHA1: 0ac7f227afdb1e68fdeaa6e7961a24028740ec42
-SHA256: d672c9d1d8105e5dcecc62baa5f6de0563fea1ecc6227f3537df2f799e287141
+Filename: lucent-desktop_1.4.0_all.deb
+Size: 52500
+MD5sum: f1d47a4ba2d3c1088e67d357195f9215
+SHA1: 0f1198626b49273998ee519282043a68ac51bef1
+SHA256: f7c5b26329904502c7060f9dec2a5956733bddf6bb7c71e485c8851958027f62
 Section: x11
 Priority: optional
 Description: Lucent desktop updates
@@ -68,17 +68,17 @@ Description: Lucent desktop updates
  Lucent update channel and shown in Apps > Updates.
 
 Package: plank
-Version: 0.11.89-6+lucent3
+Version: 0.11.89-6+lucent4
 Architecture: amd64
 Maintainer: Rico Tzschichholz <ricotz@ubuntu.com>
 Installed-Size: 516
-Depends: libplank1 (= 0.11.89-6+lucent3), libc6 (>= 2.34), libcairo2 (>= 1.13.0), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.40.0), libgnome-menu-3-0 (>= 3.2.0.1), libgtk-3-0t64 (>= 3.10.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 2.91.6)
+Depends: libplank1 (= 0.11.89-6+lucent4), libc6 (>= 2.34), libcairo2 (>= 1.13.0), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.40.0), libgnome-menu-3-0 (>= 3.2.0.1), libgtk-3-0t64 (>= 3.10.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 2.91.6)
 Suggests: libplank-doc
-Filename: plank_0.11.89-6+lucent3_amd64.deb
-Size: 147152
-MD5sum: fcd8c57896d5a78fb9d6fa3d68c1f0d5
-SHA1: ba29c44a66f5d400ad9220614749b16047f40bb7
-SHA256: a491c09860cdac9a2bff5db3bb9b62a84e67fcf0578a77b8e5d143132259c281
+Filename: plank_0.11.89-6+lucent4_amd64.deb
+Size: 147276
+MD5sum: 08ac33ee1c3d79c81ba44dde0c6c583c
+SHA1: ca1669c1caf90fe5f38d7eb671198184f8e6f53f
+SHA256: 11817a5649c697a7e66dd516d285879de743bc31d1b125deef2dd33a9c888779
 Section: utils
 Priority: optional
 Multi-Arch: foreign

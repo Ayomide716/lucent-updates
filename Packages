@@ -50,6 +50,32 @@ Description: Library to build an elegant, simple, clean dock (shared files)
  .
  This package contains the architecture-independent files.
 
+Package: libplank-common
+Source: plank
+Version: 0.11.89-6+lucent4
+Architecture: all
+Maintainer: Rico Tzschichholz <ricotz@ubuntu.com>
+Installed-Size: 443
+Depends: dconf-gsettings-backend | gsettings-backend
+Filename: pool/libplank-common_0.11.89-6+lucent4_all.deb
+Size: 107036
+MD5sum: 4ace954155b1b1517adc5e1d3277b78f
+SHA1: 3f784952479ed5c2c62362bf565b20e285ea290e
+SHA256: 45f2980b67cd1df09090c6025100a273751208722bd75322db8704696d234f90
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://gitlab.gnome.org/ricotz/plank/
+Description: Library to build an elegant, simple, clean dock (shared files)
+ Plank is a dock enabling you to start applications and manage your windows.
+ .
+ Plank is meant to be the simplest dock on the planet. The goal is to
+ provide just what a dock needs and absolutely nothing more. It is,
+ however, a library which can be extended to create other dock programs
+ with more advanced features.
+ .
+ This package contains the architecture-independent files.
+
 Package: libplank1
 Source: plank
 Version: 0.11.89-6+lucent1
@@ -88,6 +114,32 @@ Size: 301816
 MD5sum: bed53f53e7a6fff6e4d451429cac43e9
 SHA1: 400258ca0a7b8d90b1a696cf71512731a5ba8588
 SHA256: 5d2f8f1b52376265bcee96f0ed4593121e0b0e9f4c9d9ae60d982e300f53f196
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://gitlab.gnome.org/ricotz/plank/
+Description: Library to build an elegant, simple, clean dock
+ Plank is a dock enabling you to start applications and manage your windows.
+ .
+ Plank is meant to be the simplest dock on the planet. The goal is to
+ provide just what a dock needs and absolutely nothing more. It is,
+ however, a library which can be extended to create other dock programs
+ with more advanced features.
+ .
+ This package contains the shared library used by docks based on Plank.
+
+Package: libplank1
+Source: plank
+Version: 0.11.89-6+lucent4
+Architecture: amd64
+Maintainer: Rico Tzschichholz <ricotz@ubuntu.com>
+Installed-Size: 841
+Depends: libbamf3-2t64 (>= 0.4.0), libc6 (>= 2.38), libcairo-gobject2 (>= 1.13.0), libcairo2 (>= 1.14.0), libdbusmenu-glib4 (>= 0.4.2), libdbusmenu-gtk3-4 (>= 0.6.2), libgdk-pixbuf-2.0-0 (>= 2.26.0), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.44.0), libgtk-3-0t64 (>= 3.19.12), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 2.91.6), libx11-6 (>= 2:1.2.99.901), libxfixes3 (>= 1:5.0), libxi6 (>= 2:1.6.99.1), libplank-common (= 0.11.89-6+lucent4), bamfdaemon
+Filename: pool/libplank1_0.11.89-6+lucent4_amd64.deb
+Size: 302424
+MD5sum: 2170cef2662d610c5aa443884915b0d9
+SHA1: 5a64190d7f1cb19a7b14464157c38d5bb4b0d097
+SHA256: ccfe0e6a409b0e5030c799fbb314f9198acc223121c784fa94a6f5e260b6dd60
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -221,6 +273,23 @@ Description: Lucent desktop updates
  Fixes and improvements for the Lucent desktop, delivered through the
  Lucent update channel and shown in Apps > Updates.
 
+Package: lucent-desktop
+Version: 1.4.0
+Architecture: all
+Maintainer: Lucent <Ayomide716@users.noreply.github.com>
+Depends: vlc, brightnessctl, keyd, picom, dconf-cli, appstream, libnotify-bin, util-linux, systemd-timesyncd, packagekit-tools, plank (>= 0.11.89-6+lucent4), libplank1 (>= 0.11.89-6+lucent4), gsimplecal, xfce4-panel, udisks2, gvfs, thunar-volman, gnome-software-plugin-deb, python3-gi, gir1.2-lightdm-1, gir1.2-gtk-3.0, lightdm-gtk-greeter, unattended-upgrades, x11-utils, gir1.2-pango-1.0, earlyoom, thermald, python3-xlib
+Recommends: i965-va-driver
+Filename: pool/lucent-desktop_1.4.0_all.deb
+Size: 52500
+MD5sum: f1d47a4ba2d3c1088e67d357195f9215
+SHA1: 0f1198626b49273998ee519282043a68ac51bef1
+SHA256: f7c5b26329904502c7060f9dec2a5956733bddf6bb7c71e485c8851958027f62
+Section: x11
+Priority: optional
+Description: Lucent desktop updates
+ Fixes and improvements for the Lucent desktop, delivered through the
+ Lucent update channel and shown in Apps > Updates.
+
 Package: plank
 Version: 0.11.89-6+lucent1
 Architecture: amd64
@@ -257,6 +326,30 @@ Size: 147152
 MD5sum: fcd8c57896d5a78fb9d6fa3d68c1f0d5
 SHA1: ba29c44a66f5d400ad9220614749b16047f40bb7
 SHA256: a491c09860cdac9a2bff5db3bb9b62a84e67fcf0578a77b8e5d143132259c281
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://gitlab.gnome.org/ricotz/plank/
+Description: Elegant, simple, clean dock
+ Plank is a dock enabling you to start applications and manage your windows.
+ .
+ Plank is meant to be the simplest dock on the planet. The goal is to
+ provide just what a dock needs and absolutely nothing more. It is,
+ however, a library which can be extended to create other dock programs
+ with more advanced features.
+
+Package: plank
+Version: 0.11.89-6+lucent4
+Architecture: amd64
+Maintainer: Rico Tzschichholz <ricotz@ubuntu.com>
+Installed-Size: 516
+Depends: libplank1 (= 0.11.89-6+lucent4), libc6 (>= 2.34), libcairo2 (>= 1.13.0), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.40.0), libgnome-menu-3-0 (>= 3.2.0.1), libgtk-3-0t64 (>= 3.10.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 2.91.6)
+Suggests: libplank-doc
+Filename: pool/plank_0.11.89-6+lucent4_amd64.deb
+Size: 147276
+MD5sum: 08ac33ee1c3d79c81ba44dde0c6c583c
+SHA1: ca1669c1caf90fe5f38d7eb671198184f8e6f53f
+SHA256: 11817a5649c697a7e66dd516d285879de743bc31d1b125deef2dd33a9c888779
 Section: utils
 Priority: optional
 Multi-Arch: foreign
