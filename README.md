@@ -6,6 +6,11 @@ Turn it on once (Terminal):
 
     curl -fsSL https://raw.githubusercontent.com/Ayomide716/lucent-updates/main/setup.sh | sudo sh
 
+## 1.2.1
+- Clock on Lagos time, set from the internet
+- Lucent button at the top left opens search, like the Search key
+- Checks for updates 10 minutes after start-up and every 6 hours
+
 ## 1.2.0
 - Terminal shows Lucent 1.2
 - Low battery warnings at 15% and 5%
