@@ -6,6 +6,15 @@ Turn it on once (Terminal):
 
     curl -fsSL https://raw.githubusercontent.com/Ayomide716/lucent-updates/main/setup.sh | sudo sh
 
+## 1.2.0
+- Terminal shows Lucent 1.2
+- Low battery warnings at 15% and 5%
+- Ad blocker (uBlock Origin) always installed in Firefox
+- Dock calendar shows today's date
+- Apps > Installed lists your apps
+- Green dot and double-click on a title bar maximize every window; Search+Up too
+- Top bar a touch taller, with a cleaner clock font
+
 ## 1.1.0
 - Slimmer dock (smaller icons, dark glass), always visible like macOS; windows stop above it
 - No blurred strip behind the dock when a window is open
