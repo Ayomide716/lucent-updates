@@ -1,0 +1,17 @@
+Package: lucent-desktop
+Version: 1.1.0
+Architecture: all
+Maintainer: Lucent <Ayomide716@users.noreply.github.com>
+Depends: vlc, brightnessctl, keyd, plank, picom, dconf-cli
+Recommends: i965-va-driver
+Filename: pool/lucent-desktop_1.1.0_all.deb
+Size: 6524
+MD5sum: 58d58a7bfe8d165437d68c58ca3915eb
+SHA1: cc36e2425de30aa9b0bcce4360b76a8e5994cd60
+SHA256: 76a211bd9b404e76b83944405fb784289b5a4d93fe41fdf3d7c82d6db87ff3ed
+Section: x11
+Priority: optional
+Description: Lucent desktop updates
+ Fixes and improvements for the Lucent desktop, delivered through the
+ Lucent update channel and shown in Apps > Updates.
+
